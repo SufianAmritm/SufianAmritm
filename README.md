@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Sufian Majid 👋</h1>
 
 <p align="center">
-  <b>Full-Stack Developer</b> · Next.js · NestJS · Node.js · AWS · AI<br/>
+  <b>Full-Stack Developer</b> · Next.js · NestJS · Node.js · AWS · AI, Founder of **[SeoSparkle](https://seosparkle.com)**<br/>
   I build and rescue SaaS platforms, dashboards, APIs and AI-powered web apps.
 </p>
 
@@ -14,7 +14,7 @@
 ---
 
 ### 🧑‍💻 About me
-
+- Founder of **[SeoSparkle](https://seosparkle.com)**, SEO tools that help small businesses get found on Google and in AI search.
 - Software Engineer at **Intellium Labs** since 2022. I started in backend and now lead it across several products.
 - I take products from **data model to deployment**, and I fix the ones that break along the way.
 - BS in Computer Science, National University of Modern Languages.
@@ -37,6 +37,7 @@
 
 ### 🚀 Recent work
 
+- **[SeoSparkle](https://seosparkle.com)**: my own product. A website health audit and a Search Console dashboard in plain words. React, Node.js, MongoDB, Astro.
 - **Heyop (heyop.ai)**: Reddit buyer-thread finder with AI replies, built for a client. I handle it end to end: NestJS, Next.js, Stripe, Docker, CI/CD, Cloudflare.
 - **Claude Code setup**: 15 custom skills, MCP servers and a hook that keeps secrets out of AI chats.
 - **AI SEO platform**: built the integrations layer (Shopify, WordPress, Webflow, RSS, webhooks), including an app live on the Shopify App Store.

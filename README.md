@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Sufian Majid 👋</h1>
 
 <p align="center">
-  <b>Full-Stack Developer</b> · Next.js · NestJS · Node.js · AWS · AI, Founder of **[SeoSparkle](https://seosparkle.com)**<br/>
+  <b>Full-Stack Developer</b> · Next.js · NestJS · Node.js · AWS · AI - <b>Founder of <a href="https://seosparkle.com">SeoSparkle</a></b><br/>
   I build and rescue SaaS platforms, dashboards, APIs and AI-powered web apps.
 </p>
 

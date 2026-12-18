@@ -18,7 +18,7 @@
 - Software Engineer at **Intellium Labs** since 2022. I started in backend and now lead it across several products.
 - I take products from **data model to deployment**, and I fix the ones that break along the way.
 - BS in Computer Science, National University of Modern Languages.
-- Based in Multan, Pakistan. Working with clients worldwide.
+- Based in Islamabad, Pakistan. Working with clients worldwide.
 
 ### 🧩 What I build
 
